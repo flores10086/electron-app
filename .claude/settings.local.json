@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(taskkill:*)",
+      "Bash(npm run dev:*)",
+      "Bash(powershell:*)",
+      "Bash(npm install:*)",
+      "Bash(dir \"C:\\Users\\30536\\Desktop\\electron-app\\out\\renderer\\assets\" /b)",
+      "Bash(npm run build:*)",
+      "Bash(dir:*)",
+      "Bash(del \"E:\\objects_work\\electron-app\\src\\renderer\\src\\components\\chunkWorker.js\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
